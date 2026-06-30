@@ -1,0 +1,19 @@
+.statistics {
+  width: 90%;
+  max-width: 700px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,.1);
+}
+
+.statistics h2 {
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+.statistics p {
+  font-size: 18px;
+  margin: 10px 0;
+}
